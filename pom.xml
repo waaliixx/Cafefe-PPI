@@ -52,6 +52,7 @@
             <groupId>org.postgresql</groupId>
             <artifactId>postgresql</artifactId>
             <version>42.7.5</version>
+            <scope>provided</scope>
         </dependency>
         
         <!-- PrimeFaces -->
@@ -60,6 +61,7 @@
             <artifactId>primefaces</artifactId>
             <version>${primefaces.version}</version>
             <classifier>jakarta</classifier>
+            <scope>provided</scope>
         </dependency>
         
         <!-- Testing JUnit 5 -->
@@ -156,3 +158,4 @@
         </plugins>
     </build>
 </project>
+ 
